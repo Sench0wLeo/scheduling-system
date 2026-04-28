@@ -1,0 +1,46 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Node.js
+node_modules/
+package-lock.json
+
+# Environment variables (contain secrets)
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+*.stderr.log
+*.stdout.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Backend specific
+backend/__pycache__/
+backend/*.db
+
+# Frontend build
+dist/
